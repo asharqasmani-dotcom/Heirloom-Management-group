@@ -1,0 +1,811 @@
+/* ==================================================================
+   SITE-WIDE — consistency, readability & spacing refinements
+   Matches approved landing page system across all pages
+   ================================================================== */
+
+/* ---------- Global typography & rhythm ---------- */
+body {
+  font-size: 17.5px;
+  line-height: 1.68;
+}
+
+.eyebrow {
+  font-size: 12.5px;
+  letter-spacing: 0.26em;
+  margin-bottom: 26px;
+}
+
+.section-lead {
+  font-size: 1.1rem;
+  line-height: 1.68;
+  margin-top: 26px;
+}
+
+.lead-dark {
+  color: rgba(0, 40, 40, 0.78);
+}
+
+.section-lead-spaced {
+  margin-top: 20px;
+}
+
+.section {
+  padding: clamp(96px, 10vw, 128px) 0;
+}
+
+.section-head {
+  margin-bottom: 64px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  font-size: 14.5px;
+  padding: 15px 30px;
+}
+
+.page-hero-actions {
+  gap: 18px;
+  margin-top: 36px;
+}
+
+.page-hero-actions .btn {
+  padding: 16px 32px;
+}
+
+/* ---------- Cards (unified) ---------- */
+.card-grid {
+  gap: 30px;
+  align-items: stretch;
+}
+
+.card {
+  padding: 42px 36px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card h3 {
+  font-size: 1.72rem;
+  margin-bottom: 14px;
+  line-height: 1.12;
+}
+
+.card p {
+  font-size: 1.02rem;
+  line-height: 1.64;
+  flex: 1;
+}
+
+.card-outline p {
+  color: rgba(0, 40, 40, 0.75);
+}
+
+.card-emerald p {
+  color: rgba(245, 238, 222, 0.72);
+}
+
+.card-icon {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 24px;
+}
+
+.card-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* ---------- Checklist ---------- */
+.checklist-grid {
+  gap: 18px 36px;
+  margin-top: 32px;
+}
+
+.checklist-grid li {
+  font-size: 1.04rem;
+  font-weight: 500;
+  gap: 14px;
+}
+
+.checklist-grid li::before {
+  width: 24px;
+  height: 24px;
+}
+
+/* ---------- Inner page heroes ---------- */
+.page-hero {
+  min-height: clamp(520px, 68vh, 760px);
+  padding: clamp(72px, 9vw, 116px) 0 clamp(80px, 9vw, 120px);
+}
+
+.page-hero-lead {
+  font-size: 1.12rem;
+  line-height: 1.74;
+  color: rgba(245, 238, 222, 0.9);
+}
+
+.page-hero--cream .page-hero-lead {
+  color: rgba(0, 40, 40, 0.78);
+}
+
+.page-hero-title {
+  font-size: clamp(2.5rem, 4.6vw, 3.85rem);
+  margin-bottom: 28px;
+  line-height: 1.08;
+}
+
+.page-hero-bg {
+  width: min(62vw, 1040px);
+  object-position: center center;
+}
+
+.page-hero-scrim {
+  background:
+    linear-gradient(90deg,
+      var(--emerald) 0%,
+      var(--emerald) 26%,
+      rgba(0, 40, 40, 0.94) 40%,
+      rgba(0, 40, 40, 0.68) 54%,
+      rgba(0, 40, 40, 0.32) 72%,
+      rgba(0, 40, 40, 0.1) 88%,
+      transparent 100%),
+    linear-gradient(180deg,
+      rgba(0, 40, 40, 0.28) 0%,
+      transparent 24%,
+      transparent 76%,
+      rgba(0, 40, 40, 0.28) 100%);
+}
+
+/* ---------- Legacy / dark emerald bands ---------- */
+.legacy-band {
+  padding: clamp(88px, 11vw, 128px) 0;
+  border-top: 1px solid var(--gold-border-soft);
+  border-bottom: 1px solid var(--gold-border-soft);
+}
+
+.legacy-band .section-title {
+  max-width: 22ch;
+  margin-bottom: 4px;
+}
+
+.legacy-band .section-lead {
+  color: rgba(245, 238, 222, 0.88);
+  font-size: 1.1rem;
+  line-height: 1.72;
+  margin-top: 28px;
+}
+
+.legacy-band .eyebrow {
+  color: var(--gold);
+}
+
+/* ---------- Quote block ---------- */
+.quote-block p {
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+}
+
+/* ---------- Split layouts ---------- */
+.split,
+.overview-top,
+.experience-layout,
+.contact-layout,
+.contact-hero-layout {
+  gap: clamp(44px, 5vw, 76px);
+}
+
+/* ---------- Feature / criteria / icon cards ---------- */
+.feature h3 { font-size: 1.4rem; }
+.feature p { font-size: 1rem; line-height: 1.64; }
+
+.criteria-card,
+.icon-grid-card {
+  padding: 36px 30px;
+}
+
+.criteria-card h3,
+.icon-grid-card h3 {
+  font-size: 1.45rem;
+  margin-bottom: 10px;
+}
+
+.criteria-card p,
+.icon-grid-card p {
+  font-size: 1rem;
+  line-height: 1.64;
+}
+
+.process-card {
+  padding: 34px 28px;
+}
+
+.process-card h3 { font-size: 1.38rem; }
+.process-card p { font-size: 0.98rem; line-height: 1.62; }
+
+/* ---------- Partners cards ---------- */
+.partners-cards {
+  gap: 30px;
+  align-items: stretch;
+}
+
+.partners-card {
+  min-height: 252px;
+}
+
+.partners-card-copy {
+  padding: 36px 28px 36px 36px;
+}
+
+.partners-card-icon {
+  width: 56px;
+  height: 56px;
+}
+
+.partners-card-num {
+  font-size: 1.5rem;
+}
+
+.partners-card h3 {
+  font-size: 1.68rem;
+  margin-bottom: 14px;
+}
+
+.partners-card p {
+  font-size: 1rem;
+  line-height: 1.64;
+  color: rgba(0, 40, 40, 0.75);
+}
+
+.partners-intro {
+  margin-bottom: 64px;
+  max-width: 680px;
+}
+
+/* ---------- Why / standard cards ---------- */
+.why-card {
+  padding: 36px 32px;
+  background: rgba(4, 50, 47, 0.92);
+  backdrop-filter: blur(8px);
+}
+
+.why-body h3 { font-size: 1.52rem; margin-bottom: 10px; }
+.why-body p { font-size: 1rem; line-height: 1.64; color: rgba(245, 238, 222, 0.78); }
+
+.standard-card h3 { font-size: 1.32rem; }
+.standard-card p { font-size: 0.96rem; line-height: 1.6; }
+
+/* ---------- CTA band ---------- */
+.cta-band {
+  padding: clamp(72px, 9vw, 104px) 0;
+}
+
+.cta-band-copy .section-lead {
+  margin-top: 18px;
+}
+
+/* ---------- Timeline ---------- */
+.timeline-body h3 { font-size: 1.42rem; }
+.timeline-body p { font-size: 1rem; line-height: 1.64; }
+
+/* ---------- Forms ---------- */
+.field label {
+  font-size: 12.5px;
+  margin-bottom: 9px;
+}
+
+.field input,
+.field select,
+.field textarea {
+  font-size: 15.5px;
+  padding: 15px 16px;
+}
+
+.field {
+  margin-bottom: 22px;
+}
+
+.contact-form {
+  padding: clamp(32px, 3.5vw, 48px);
+}
+
+.contact-inquiry-list li {
+  font-size: 1.05rem;
+}
+
+.feature-list-inline li {
+  font-size: 1.04rem;
+}
+
+/* ---------- FAQ ---------- */
+.faq-item summary {
+  font-size: clamp(1.28rem, 2.2vw, 1.58rem);
+  padding: 28px 4px;
+  line-height: 1.3;
+}
+
+.faq-answer p {
+  font-size: 1.05rem;
+  line-height: 1.66;
+  color: rgba(0, 40, 40, 0.75);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  padding: 96px 0 40px;
+}
+
+.footer-tagline {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: rgba(245, 238, 222, 0.82);
+  max-width: 32ch;
+  font-weight: 400;
+}
+
+.footer-nav a,
+.footer-contact a {
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+
+.footer-legacy {
+  font-size: 1.38rem;
+}
+
+.footer-bottom p {
+  font-size: 14px;
+}
+
+.footer-nav h4,
+.footer-contact h4,
+.footer-brand-col h4 {
+  font-size: 12.5px;
+  margin-bottom: 22px;
+}
+
+.footer-inner {
+  gap: 48px;
+  padding-bottom: 56px;
+}
+
+#why .why-bg-scrim {
+  background:
+    linear-gradient(90deg,
+      rgba(0, 40, 40, 0.65) 0%,
+      rgba(0, 40, 40, 0.4) 38%,
+      rgba(0, 40, 40, 0.18) 58%,
+      transparent 78%),
+    linear-gradient(180deg,
+      rgba(0, 40, 40, 0.32) 0%,
+      transparent 26%,
+      transparent 72%,
+      rgba(0, 40, 40, 0.28) 100%);
+}
+
+#operating-model .om-bg-scrim {
+  background:
+    linear-gradient(90deg,
+      rgba(0, 40, 40, 0.96) 0%,
+      rgba(0, 40, 40, 0.92) 34%,
+      rgba(0, 40, 40, 0.72) 52%,
+      rgba(0, 40, 40, 0.45) 70%,
+      rgba(0, 40, 40, 0.2) 88%,
+      transparent 100%),
+    linear-gradient(180deg,
+      rgba(0, 40, 40, 0.35) 0%,
+      transparent 24%,
+      transparent 76%,
+      rgba(0, 40, 40, 0.3) 100%);
+}
+
+.section-emerald .section-lead {
+  color: rgba(245, 238, 222, 0.88);
+}
+
+.experience-list li {
+  font-size: 1.04rem;
+  color: rgba(0, 40, 40, 0.85);
+}
+
+.callout h3 {
+  font-size: 1.18rem;
+}
+
+.callout p {
+  font-size: 1rem;
+}
+
+.why-list {
+  gap: 28px;
+}
+
+.feature-list {
+  gap: 28px;
+  margin-top: 40px;
+}
+
+.timeline-step {
+  padding: 34px 0;
+}
+
+/* ==================================================================
+   GLOBAL CONSISTENCY — warm cards, icons, layout fixes
+   ================================================================== */
+
+.section-title-full {
+  max-width: none;
+}
+
+#property-experience .section-head {
+  margin-bottom: 56px;
+}
+
+#property-experience .card-grid {
+  align-items: stretch;
+}
+
+#roadmap .section-head {
+  margin-bottom: 56px;
+  max-width: none;
+}
+
+#roadmap .timeline {
+  max-width: 840px;
+}
+
+#who-we-partner .section-head {
+  margin-bottom: 56px;
+}
+
+#funding .section-head {
+  max-width: 720px;
+}
+
+.section-head .section-title {
+  max-width: 28ch;
+}
+
+.section-cream .icon-dark {
+  background: rgba(182, 151, 94, 0.14);
+  border-color: var(--gold-border);
+  color: var(--gold);
+}
+
+.icon-grid {
+  align-items: stretch;
+  gap: 28px;
+}
+
+.icon-grid-card {
+  overflow: visible;
+  transition: transform 0.4s var(--ease), border-color 0.4s var(--ease);
+  min-height: 148px;
+}
+
+.icon-grid-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+}
+
+.icon-grid-card > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.icon-grid-card h3 {
+  font-size: 1.48rem;
+  margin-bottom: 10px;
+}
+
+.icon-grid-card p {
+  font-size: 1.02rem;
+  line-height: 1.66;
+}
+
+.criteria-grid {
+  gap: 28px;
+  align-items: stretch;
+}
+
+.criteria-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.criteria-card p {
+  flex: 1;
+}
+
+/* Operating standards — dark section readability */
+.standards-grid {
+  gap: 28px;
+  align-items: stretch;
+}
+
+.standard-card {
+  padding: 40px 28px;
+  transition: transform 0.4s var(--ease), border-color 0.4s var(--ease);
+}
+
+.standard-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+}
+
+.standard-card h3 {
+  font-size: 1.38rem;
+  margin-bottom: 10px;
+}
+
+.standard-card p {
+  font-size: 1rem;
+  line-height: 1.64;
+}
+
+/* Timelines */
+.timeline {
+  max-width: 840px;
+}
+
+.section-emerald .timeline {
+  margin: 0 auto;
+}
+
+.section-emerald .timeline-step {
+  padding: 38px 0;
+}
+
+.section-cream .timeline {
+  margin: 0;
+}
+
+.section-cream .timeline-step {
+  padding: 36px 0;
+}
+
+.timeline-num {
+  padding-top: 4px;
+}
+
+.timeline-body h3 {
+  margin-bottom: 10px;
+}
+
+/* Partners — align with global card system */
+.partners-card {
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.4s var(--ease), border-color 0.4s var(--ease);
+  overflow: hidden;
+}
+
+.partners-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+}
+
+.partners-card-media img {
+  object-position: center center;
+}
+
+/* Contact page hero */
+.page-hero--cream {
+  min-height: auto;
+  padding: clamp(96px, 11vw, 132px) 0 clamp(80px, 9vw, 108px);
+}
+
+.contact-hero-card h3 {
+  font-size: 1.55rem;
+}
+
+.contact-hero-card li {
+  font-size: 1.02rem;
+  line-height: 1.55;
+}
+
+.contact-section {
+  padding-top: clamp(72px, 8vw, 96px);
+}
+
+.contact-info .section-title {
+  max-width: 22ch;
+}
+
+/* Process step numbers in cards */
+.step-num {
+  font-family: var(--font-title);
+  font-size: 1.4rem;
+  color: var(--gold);
+  line-height: 1;
+}
+
+/* Footer headings — gold, not burgundy */
+.footer-nav h4,
+.footer-contact h4,
+.footer-brand-col h4 {
+  color: var(--gold);
+}
+
+/* CRE discipline split alignment */
+#cre-discipline .card-grid {
+  align-content: start;
+}
+
+#cre-discipline .split > .reveal:first-child {
+  align-self: center;
+}
+
+/* Partnership process — premium spacing */
+#partnership-process .section-head {
+  margin-bottom: 48px;
+  max-width: 680px;
+}
+
+#partnership-process .timeline-step:first-child {
+  padding-top: 8px;
+}
+
+#operating-standards .section-head {
+  margin-bottom: 56px;
+  max-width: 720px;
+}
+
+/* Form premium touches */
+.contact-form .btn-block {
+  margin-top: 8px;
+  padding: 16px 32px;
+}
+
+.form-success {
+  background: rgba(48, 150, 147, 0.1);
+  border-color: rgba(48, 150, 147, 0.35);
+}
+
+/* Feature list on partners page */
+.feature-list-inline li {
+  padding: 4px 0;
+  line-height: 1.55;
+}
+
+/* ==================================================================
+   DESKTOP (min-width: 1025px)
+   ================================================================== */
+@media (min-width: 1025px) {
+  :root {
+    --pad-y: 120px;
+  }
+
+  .primary-nav a {
+    font-size: 16.5px;
+    letter-spacing: 0.03em;
+    color: var(--cream);
+  }
+
+  .header-cta {
+    font-size: 14.5px;
+    padding: 15px 32px;
+  }
+
+  /* Container alignment — match landing page */
+  .site-header > .container.header-inner,
+  .hero > .container.hero-inner,
+  .page-hero > .container.page-hero-inner {
+    margin-left: max(32px, calc((100vw - var(--container)) / 2 - 80px));
+    margin-right: auto;
+    padding-left: 32px;
+    padding-right: var(--pad-x);
+  }
+
+  .section-lead {
+    font-size: 1.12rem;
+    line-height: 1.7;
+  }
+
+  .card h3 { font-size: 1.78rem; }
+  .card p { font-size: 1.05rem; line-height: 1.66; }
+
+  .checklist-grid li {
+    font-size: 1.06rem;
+  }
+
+  .page-hero {
+    min-height: clamp(580px, 72vh, 820px);
+  }
+
+  .page-hero--cream {
+    min-height: auto;
+  }
+
+  .page-hero-lead {
+    font-size: 1.15rem;
+    line-height: 1.76;
+  }
+
+  .page-hero-title {
+    font-size: clamp(2.65rem, 4.2vw, 3.95rem);
+  }
+
+  .legacy-band .section-lead {
+    font-size: 1.12rem;
+  }
+
+  .partners-card {
+    min-height: 260px;
+  }
+
+  .partners-card h3 { font-size: 1.74rem; }
+  .partners-card p { font-size: 1.03rem; }
+
+  .why-body h3 { font-size: 1.56rem; }
+  .why-body p { font-size: 1.03rem; }
+
+  .faq-item summary { font-size: 1.56rem; padding: 30px 4px; }
+  .faq-answer p { font-size: 1.06rem; }
+
+  .footer-nav a,
+  .footer-contact a { font-size: 1.05rem; }
+
+  .footer-bottom p { font-size: 14.5px; }
+
+  .contact-form { padding: 44px 48px; }
+
+  .icon-grid-card h3 { font-size: 1.52rem; }
+  .icon-grid-card p { font-size: 1.05rem; }
+
+  .standard-card h3 { font-size: 1.42rem; }
+  .standard-card p { font-size: 1.03rem; }
+
+  .timeline-body h3 { font-size: 1.48rem; }
+  .timeline-body p { font-size: 1.03rem; }
+
+  .criteria-card h3 { font-size: 1.5rem; }
+  .criteria-card p { font-size: 1.03rem; }
+
+  .section-head .section-title { max-width: 30ch; }
+  .section-title-full { max-width: none; }
+
+  .contact-hero-card li { font-size: 1.04rem; }
+
+  .field input,
+  .field select,
+  .field textarea { font-size: 16px; }
+}
+
+/* ==================================================================
+   TABLET
+   ================================================================== */
+@media (max-width: 1024px) {
+  .section {
+    padding: clamp(80px, 9vw, 96px) 0;
+  }
+
+  .card {
+    padding: 36px 30px;
+  }
+}
+
+/* ==================================================================
+   MOBILE
+   ================================================================== */
+@media (max-width: 720px) {
+  body { font-size: 16.5px; }
+
+  .section {
+    padding: clamp(64px, 8vw, 80px) 0;
+  }
+
+  .card {
+    padding: 32px 26px;
+  }
+
+  .card h3 { font-size: 1.5rem; }
+
+  .checklist-grid {
+    gap: 16px 20px;
+  }
+
+  .page-hero-actions .btn {
+    flex: 1 1 auto;
+  }
+}
