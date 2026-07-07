@@ -30,11 +30,11 @@ body {
 }
 
 .section {
-  padding: clamp(96px, 10vw, 128px) 0;
+  padding: var(--pad-y) 0;
 }
 
 .section-head {
-  margin-bottom: 64px;
+  margin-bottom: var(--section-gap, 48px);
 }
 
 /* ---------- Buttons ---------- */
@@ -669,115 +669,11 @@ body {
 }
 
 /* ==================================================================
-   DESKTOP (min-width: 1025px)
-   ================================================================== */
-@media (min-width: 1025px) {
-  :root {
-    --pad-y: 120px;
-  }
-
-  .primary-nav a {
-    font-size: 16.5px;
-    letter-spacing: 0.03em;
-    color: var(--cream);
-  }
-
-  .header-cta {
-    font-size: 14.5px;
-    padding: 15px 32px;
-  }
-
-  /* Container alignment — match landing page */
-  .site-header > .container.header-inner,
-  .hero > .container.hero-inner,
-  .page-hero > .container.page-hero-inner {
-    margin-left: max(32px, calc((100vw - var(--container)) / 2 - 80px));
-    margin-right: auto;
-    padding-left: 32px;
-    padding-right: var(--pad-x);
-  }
-
-  .section-lead {
-    font-size: 1.12rem;
-    line-height: 1.7;
-  }
-
-  .card h3 { font-size: 1.78rem; }
-  .card p { font-size: 1.05rem; line-height: 1.66; }
-
-  .checklist-grid li {
-    font-size: 1.06rem;
-  }
-
-  .page-hero {
-    min-height: clamp(580px, 72vh, 820px);
-  }
-
-  .page-hero--cream {
-    min-height: auto;
-  }
-
-  .page-hero-lead {
-    font-size: 1.15rem;
-    line-height: 1.76;
-  }
-
-  .page-hero-title {
-    font-size: clamp(2.65rem, 4.2vw, 3.95rem);
-  }
-
-  .legacy-band .section-lead {
-    font-size: 1.12rem;
-  }
-
-  .partners-card {
-    min-height: 260px;
-  }
-
-  .partners-card h3 { font-size: 1.74rem; }
-  .partners-card p { font-size: 1.03rem; }
-
-  .why-body h3 { font-size: 1.56rem; }
-  .why-body p { font-size: 1.03rem; }
-
-  .faq-item summary { font-size: 1.56rem; padding: 30px 4px; }
-  .faq-answer p { font-size: 1.06rem; }
-
-  .footer-nav a,
-  .footer-contact a { font-size: 1.05rem; }
-
-  .footer-bottom p { font-size: 14.5px; }
-
-  .contact-form { padding: 44px 48px; }
-
-  .icon-grid-card h3 { font-size: 1.52rem; }
-  .icon-grid-card p { font-size: 1.05rem; }
-
-  .standard-card h3 { font-size: 1.42rem; }
-  .standard-card p { font-size: 1.03rem; }
-
-  .timeline-body h3 { font-size: 1.48rem; }
-  .timeline-body p { font-size: 1.03rem; }
-
-  .criteria-card h3 { font-size: 1.5rem; }
-  .criteria-card p { font-size: 1.03rem; }
-
-  .section-head .section-title { max-width: 30ch; }
-  .section-title-full { max-width: none; }
-
-  .contact-hero-card li { font-size: 1.04rem; }
-
-  .field input,
-  .field select,
-  .field textarea { font-size: 16px; }
-}
-
-/* ==================================================================
    TABLET
    ================================================================== */
 @media (max-width: 1024px) {
   .section {
-    padding: clamp(80px, 9vw, 96px) 0;
+    padding: var(--pad-y) 0;
   }
 
   .card {

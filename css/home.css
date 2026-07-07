@@ -94,33 +94,6 @@ body.home .checklist-grid li::before {
   border-color: var(--gold-border);
 }
 
-/* Header — larger on desktop */
-@media (min-width: 1025px) {
-  body.home .site-header > .container.header-inner {
-    height: 152px;
-    min-height: 152px;
-  }
-
-  body.home .brand-logo {
-    width: 235px;
-  }
-
-  body.home .primary-nav a {
-    font-size: 17px;
-    letter-spacing: 0.035em;
-  }
-
-  body.home .header-cta {
-    font-size: 15px;
-    padding: 17px 36px;
-  }
-
-  body.home section[id],
-  body.home footer[id] {
-    scroll-margin-top: 152px;
-  }
-}
-
 /* Hero */
 body.home .hero-lead {
   font-size: 1.14rem;
@@ -168,45 +141,10 @@ body.home .hero-badge {
   background: rgba(0, 40, 40, 0.85);
 }
 
-@media (min-width: 1025px) {
-  body.home .hero {
-    min-height: clamp(1050px, 88vh, 1180px);
-    padding: clamp(100px, 9vw, 136px) 0 clamp(108px, 9vw, 144px);
-  }
-
-  body.home .hero-title {
-    margin-bottom: 36px;
-  }
-
-  body.home .hero-lead {
-    font-size: 1.17rem;
-  }
-
-  body.home .proof-row li {
-    font-size: 16px;
-    padding: 36px 28px;
-  }
-
-  body.home .section-lead,
-  body.home .lead-dark {
-    font-size: 1.14rem;
-  }
-
-  body.home .checklist-grid li {
-    font-size: 1.08rem;
-  }
-}
-
 /* Marquee */
 body.home .marquee { padding: 20px 0; }
 body.home .marquee-track { gap: 32px; }
 body.home .marquee-track span { font-size: 1.24rem; letter-spacing: 0.08em; }
-
-@media (min-width: 1025px) {
-  body.home .marquee { padding: 22px 0; }
-  body.home .marquee-track { gap: 36px; }
-  body.home .marquee-track span { font-size: 1.34rem; }
-}
 
 /* Overview emerald cards */
 body.home .overview-cards {
@@ -216,12 +154,6 @@ body.home .overview-cards {
 body.home .overview-cards .card p {
   font-size: 1.05rem;
   line-height: 1.66;
-}
-
-@media (min-width: 1025px) {
-  body.home .overview-cards .card p {
-    font-size: 1.07rem;
-  }
 }
 
 /* Stakeholder cards — warm cream, no white */
@@ -269,11 +201,6 @@ body.home .partners-card-media::after {
 body.home .partners-cards {
   gap: 30px;
   align-items: stretch;
-}
-
-@media (min-width: 1025px) {
-  body.home .partners-card h3 { font-size: 1.76rem; }
-  body.home .partners-card p { font-size: 1.06rem; }
 }
 
 /* Dark image sections */
@@ -421,16 +348,6 @@ body.home .faq-icon::after {
   background: var(--gold);
 }
 
-@media (min-width: 1025px) {
-  body.home .faq-item summary {
-    font-size: 1.6rem;
-  }
-
-  body.home .faq-answer p {
-    font-size: 1.08rem;
-  }
-}
-
 /* Footer */
 body.home .site-footer {
   padding: 100px 0 44px;
@@ -465,15 +382,4 @@ body.home .footer-legacy {
 body.home .footer-bottom p {
   font-size: 14.5px;
   color: rgba(245, 238, 222, 0.65);
-}
-
-@media (min-width: 1025px) {
-  body.home .footer-nav a,
-  body.home .footer-contact a {
-    font-size: 1.06rem;
-  }
-
-  body.home .footer-bottom p {
-    font-size: 15px;
-  }
 }
